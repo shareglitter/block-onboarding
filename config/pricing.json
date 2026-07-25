@@ -1,0 +1,11 @@
+{
+  "tiers": [
+    { "min_ft": 0,   "max_ft": 150, "cost": null,  "label": "Skip - too short" },
+    { "min_ft": 150, "max_ft": 300, "cost": 100,   "label": "Short block - only if specifically requested" },
+    { "min_ft": 300, "max_ft": 600, "cost": 200,   "label": "Standard" },
+    { "min_ft": 600, "max_ft": 900, "cost": 300,   "label": "" },
+    { "min_ft": 900, "max_ft": 99999, "cost": 400, "label": "" }
+  ],
+  "currency": "USD",
+  "notes": "Cost is per block per month. Blocks under 150 ft are excluded. 150-300 ft blocks ($100) are available but generally avoided."
+}

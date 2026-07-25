@@ -1,0 +1,25 @@
+{
+  "partners": {
+    "washington_west": {
+      "name": "Washington West Civic Association",
+      "website": "https://washwestcivic.org",
+      "description": "Philadelphia's First Civic Association - Center City / Washington Square West",
+      "boundary": {
+        "type": "envelope",
+        "west": -75.1645,
+        "east": -75.1525,
+        "north": 39.9535,
+        "south": 39.9425,
+        "notes": "Roughly Broad St (west) to 7th St (east), Market St (north) to South St (south)"
+      },
+      "exclude_classes": [1, 6, 7, 8, 9],
+      "notes": "Class 1 = expressways, 6+ = alleys/stubs/service roads"
+    }
+  },
+  "_schema": {
+    "boundary.type": "envelope (rectangle) or polygon (list of [lng, lat] points)",
+    "boundary.west/east/north/south": "GPS coordinates for envelope type",
+    "boundary.coordinates": "Array of [lng, lat] pairs for polygon type (close the ring)",
+    "exclude_classes": "Street class codes to filter out. Default: [1, 6, 7, 8, 9]"
+  }
+}
